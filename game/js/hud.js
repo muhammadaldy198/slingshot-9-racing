@@ -136,7 +136,7 @@ export function drawCountdown(ctx, w, h, state) {
 export function drawGarage(ctx, w, h, selectedCar, selectedTrack) {
   ctx.fillStyle = "rgba(8,35,61,.45)"; ctx.fillRect(0, 0, w, h);
   text(ctx, "SLINGSHOT 9", w / 2, 58, 62, "#ffc400", "center");
-  text(ctx, "9 GATES · 8 CARS · 3 LAPS — BRAKE INSIDE, SLING OUTSIDE", w / 2, 104, 22, "#ffffff", "center");
+  text(ctx, "8 CARS · 3 LAPS — BRAKE INSIDE, SLING OUTSIDE", w / 2, 104, 22, "#ffffff", "center");
   CARS.forEach((car, i) => {
     const x = 70 + i * 390, y = 138, cw = 360, ch = 252;
     plate(ctx, x, y, cw, ch, i === selectedCar ? "rgba(255,243,196,.97)" : "rgba(8,35,61,.9)");
