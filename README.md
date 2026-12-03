@@ -1,4 +1,4 @@
-# SLINGSHOT 9 — 9 Gates · 8 Cars · 3 Laps
+# SLINGSHOT 9 — Brake Inside · Sling Outside
 
 [![make.fun competition](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 [![rank](https://make.fun/badge/best-racing-game-20261202-2000/muhammadaldy198/slingshot-9-racing/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
